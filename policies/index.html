@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- BASE:START (managed by Coding Agent — do not edit) -->
+<base href="/gwb2u-website/policies/">
+<!-- BASE:END -->
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+
+<meta name="theme-color" content="#12358f">
+<link rel="canonical" href="https://www.gwb2u.com/policies/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://lh3.googleusercontent.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Manrope:wght@400;500;600;700;800&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;700&display=swap" rel="stylesheet">
+
+
+<!-- SEO Meta Tags -->
+<title>Policies &amp; Governance | GinsengWorld</title>
+<meta name="description" content="Privacy Policy, Product Return &amp; Exchange Policy, Anti-Bribery &amp; Corruption Policy and Whistleblower Policy." />
+<meta property="og:title" content="Policies &amp; Governance | GinsengWorld" />
+<meta property="og:description" content="Privacy Policy, Product Return &amp; Exchange Policy, Anti-Bribery &amp; Corruption Policy and Whistleblower Policy." />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Policies &amp; Governance | GinsengWorld" />
+<meta name="twitter:description" content="Privacy Policy, Product Return &amp; Exchange Policy, Anti-Bribery &amp; Corruption Policy and Whistleblower Policy." />
+<!-- End SEO Meta Tags -->
+<script data-lp-token-hydrate>
+(function(){try{
+  var slug="lp-836733cf-9a79-46d9-8990-8bd77fedc76f";
+  var SITEK="";
+  var SK='lp_access_'+slug;
+  var map={access_token:'lp_pw_',allowlist_access_token:'lp_al_',pin_access_token:'lp_pin_',paywall_access_token:'lp_paid_'};
+  function siteTok(){try{return SITEK?localStorage.getItem(SITEK):null;}catch(e){return null;}}
+  var u=new URL(location.href);var found=null;var changed=false;
+  var PINP=true;
+  if(!PINP){try{localStorage.removeItem('lp_pin_'+slug);if(SITEK)localStorage.removeItem(SITEK);}catch(e){}}
+  Object.keys(map).forEach(function(p){var v=u.searchParams.get(p);if(v){found=v;try{if(PINP||p!=='pin_access_token'){localStorage.setItem(map[p]+slug,v);if(SITEK&&p==='pin_access_token')localStorage.setItem(SITEK,v);}}catch(e){}if(p==='pin_access_token'){try{sessionStorage.setItem('lp_fresh_'+slug,'1');}catch(e){}}u.searchParams.delete(p);changed=true;}});
+  if(found){try{sessionStorage.setItem(SK,found);}catch(e){}}
+  else{try{if(!sessionStorage.getItem(SK)){var t=localStorage.getItem('lp_pw_'+slug)||localStorage.getItem('lp_al_'+slug)||localStorage.getItem('lp_pin_'+slug)||localStorage.getItem('lp_paid_'+slug)||siteTok();if(t)sessionStorage.setItem(SK,t);}}catch(e){}}
+  if(changed){try{history.replaceState(null,'',u.toString());}catch(e){}}
+  function getTok(){try{return sessionStorage.getItem(SK)||localStorage.getItem('lp_pw_'+slug)||localStorage.getItem('lp_al_'+slug)||localStorage.getItem('lp_pin_'+slug)||localStorage.getItem('lp_paid_'+slug)||siteTok();}catch(e){return null;}}
+  function needsToken(url,method){if(!url)return false;var s=String(url);var m=(method||'GET').toUpperCase();var isSheetWrite=(m==='POST'||m==='PATCH'||m==='PUT'||m==='DELETE')&&/\/sheet-rows(\/|$|\?)/.test(s);var isSheetRead=/\/sheet-data(\/|$|\?)/.test(s);var isLlm=/\/api\/landing-pages\/public\/[^/]+\/(llm|llm-config)(\/|$|\?)/.test(s);return isSheetWrite||isSheetRead||isLlm;}
+  if(window.fetch){var _f=window.fetch;window.fetch=function(input,init){try{var url=typeof input==='string'?input:(input&&input.url)||'';var method=(init&&init.method)||(input&&input.method)||'GET';if(needsToken(url,method)){var tok=getTok();if(tok){init=init||{};var h=new Headers(init.headers||(typeof input!=='string'?input.headers:undefined)||{});if(!h.has('X-Landing-Page-Token'))h.set('X-Landing-Page-Token',tok);init.headers=h;}}}catch(e){}return _f.call(this,input,init);};}
+  if(window.XMLHttpRequest){var _o=XMLHttpRequest.prototype.open;var _s=XMLHttpRequest.prototype.send;XMLHttpRequest.prototype.open=function(m,u){this.__lpM=m;this.__lpU=u;return _o.apply(this,arguments);};XMLHttpRequest.prototype.send=function(){try{if(needsToken(this.__lpU,this.__lpM)){var tok=getTok();if(tok)this.setRequestHeader('X-Landing-Page-Token',tok);}}catch(e){}return _s.apply(this,arguments);};}
+}catch(e){}})();
+</script>
+
+<script data-field-replace>
+(function(){
+  var params=new URLSearchParams(window.location.search);
+  var fields={};
+  var paramMap={
+    'first_name':'firstName','last_name':'lastName','full_name':'fullName',
+    'email':'email','phone':'phone','company':'company',
+    'city':'city','state':'state','country':'country'
+  };
+  var skipTags={'SCRIPT':1,'STYLE':1,'NOSCRIPT':1,'TEXTAREA':1,'CODE':1,'PRE':1};
+  var hasUrlFields=false;
+  for(var p in paramMap){
+    var v=params.get(p);
+    if(v){fields[paramMap[p]]=v;hasUrlFields=true;}
+  }
+  var contactId=params.get('contact_id');
+  function esc(s){
+    if(!s)return s;
+    var d=document.createElement('div');
+    d.appendChild(document.createTextNode(s));
+    return d.innerHTML;
+  }
+  function doReplace(data){
+    var r={};
+    r['{{full_name}}']=esc(((data.firstName||'')+' '+(data.lastName||'')).trim()||((data.fullName||data.name)||''));
+    r['{{first_name}}']=esc(data.firstName||(data.name?data.name.split(' ')[0]:'')||'');
+    r['{{last_name}}']=esc(data.lastName||(data.name&&data.name.indexOf(' ')>-1?data.name.substring(data.name.indexOf(' ')+1):'')||'');
+    r['{{email}}']=esc(data.email||'');
+    r['{{phone}}']=esc(data.phone||'');
+    r['{{company}}']=esc(data.company||'');
+    r['{{city}}']=esc(data.city||'');
+    r['{{state}}']=esc(data.state||'');
+    r['{{country}}']=esc(data.country||'');
+    r['{{date}}']=new Date().toLocaleDateString();
+    r['{{time}}']=new Date().toLocaleTimeString();
+    r['{{location}}']=[data.city,data.state,data.country].filter(Boolean).join(', ');
+    r['{{tracking_id}}']=esc(data.trackingId||'');
+    r['{{lastClickedProduct}}']=esc(data.lastClickedProduct||'');
+    r['{{lastProductClickDate}}']=esc(data.lastProductClickDate||'');
+    r['{{lastClickedProductPrice}}']=esc(data.lastClickedProductPrice||'');
+    r['{{lastClickedProductURL}}']=esc(data.lastClickedProductURL||'');
+    r['{{productsClickedCount}}']=esc(data.productsClickedCount||'0');
+    r['{{ip_address}}']=esc(data.ipAddress||'');
+    r['{{ip}}']=esc(data.ipAddress||'');
+    if(data.customFields){
+      for(var k in data.customFields){
+        r['{{'+k+'}}']=esc(String(data.customFields[k]||''));
+      }
+    }
+    params.forEach(function(v,k){
+      if(!paramMap[k]&&k!=='contact_id'&&k!=='page_id'&&k.indexOf('utm_')!==0){
+        r['{{'+k+'}}']=esc(v);
+      }
+    });
+    var hasValues=false;
+    for(var key in r){if(r[key]){hasValues=true;break;}}
+    if(!hasValues)return;
+    var walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,{
+      acceptNode:function(n){
+        var p=n.parentNode;
+        if(p&&skipTags[p.nodeName])return NodeFilter.FILTER_REJECT;
+        return NodeFilter.FILTER_ACCEPT;
+      }
+    });
+    var node;
+    while(node=walker.nextNode()){
+      var txt=node.nodeValue;
+      if(txt&&txt.indexOf('{{')>-1){
+        var changed=txt;
+        for(var ph in r){
+          if(r[ph]&&changed.indexOf(ph)>-1){
+            changed=changed.split(ph).join(r[ph]);
+          }
+        }
+        if(changed!==txt)node.nodeValue=changed;
+      }
+    }
+    var attrs=['value','placeholder','content','alt','title'];
+    attrs.forEach(function(attr){
+      var els=document.querySelectorAll('['+attr+'*="{{"]');
+      for(var i=0;i<els.length;i++){
+        var tag=els[i].tagName;
+        if(skipTags[tag])continue;
+        var val=els[i].getAttribute(attr);
+        if(val){
+          var nv=val;
+          for(var ph in r){
+            if(r[ph]&&nv.indexOf(ph)>-1){
+              nv=nv.split(ph).join(r[ph]);
+            }
+          }
+          if(nv!==val)els[i].setAttribute(attr,nv);
+        }
+      }
+    });
+  }
+  function run(){
+    if(contactId){
+      var xhr=new XMLHttpRequest();
+      xhr.open('GET','https://my.chatbees.io/api/landing/context/'+encodeURIComponent(contactId)+'?page_id=11153');
+      xhr.onload=function(){
+        if(xhr.status===200){
+          try{
+            var resp=JSON.parse(xhr.responseText);
+            if(resp.success&&resp.contact){
+              var merged=resp.contact;
+              for(var k in fields){merged[k]=fields[k];}
+              doReplace(merged);
+              return;
+            }
+          }catch(e){}
+        }
+        if(hasUrlFields)doReplace(fields);
+      };
+      xhr.onerror=function(){if(hasUrlFields)doReplace(fields);};
+      xhr.send();
+    }else if(hasUrlFields){
+      doReplace(fields);
+    }
+  }
+  if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',run);}
+  else{run();}
+})();
+</script>
+<script data-payment>
+(function(){
+  var slug='SLKtHnyv7';
+  var apiBase='https://my.chatbees.io';
+  var successSubtext='';var successBtnLabel='Continue';var successBtnColor='#16a34a';var successRedirect='';
+  function findEmail(){
+    var ids=['email','emailAddress','buyer-email','buyerEmail','user-email','userEmail','checkout-email','customer-email','contact-email'];
+    for(var i=0;i<ids.length;i++){var el=document.getElementById(ids[i]);if(el&&el.value&&el.value.includes('@'))return el.value.trim();}
+    var inputs=document.querySelectorAll('input[type="email"],input[name*="email"],input[placeholder*="email"],input[placeholder*="Email"]');
+    for(var j=0;j<inputs.length;j++){if(inputs[j].value&&inputs[j].value.includes('@'))return inputs[j].value.trim();}
+    return '';
+  }
+  function findName(){
+    var ids=['name','fullName','full-name','buyer-name','buyerName','customer-name','userName','user-name'];
+    for(var i=0;i<ids.length;i++){var el=document.getElementById(ids[i]);if(el&&el.value)return el.value.trim();}
+    var inputs=document.querySelectorAll('input[name*="name"]:not([name*="email"]):not([type="email"]),input[placeholder*="name"]:not([placeholder*="email"]):not([type="email"]),input[placeholder*="Name"]:not([type="email"])');
+    for(var j=0;j<inputs.length;j++){if(inputs[j].value)return inputs[j].value.trim();}
+    return '';
+  }
+  function findPhone(){var ids=['phone','phoneNumber','phone-number','tel','telephone','mobile','mobileNumber','cell','contact-phone','buyer-phone'];for(var i=0;i<ids.length;i++){var el=document.getElementById(ids[i]);if(el&&el.value&&el.value.trim())return el.value.trim();}var inputs=document.querySelectorAll('input[type="tel"],input[name*="phone"],input[name*="tel"],input[name*="mobile"],input[placeholder*="phone"],input[placeholder*="Phone"]');for(var j=0;j<inputs.length;j++){if(inputs[j].value&&inputs[j].value.trim())return inputs[j].value.trim();}return '';}
+  var __realProcessPayment=function(a,b,c,d,e){
+    var amountCents,email,productName,productDescription,customerName,quantity;
+    if(a&&typeof a==='object'){
+      amountCents=a.amountCents;email=a.email;productName=a.productName;
+      productDescription=a.productDescription||'';customerName=a.name||'';quantity=a.quantity||1;
+    }else{
+      amountCents=typeof a==='number'?a:0;productName=typeof b==='string'?b:'';
+      productDescription=typeof c==='string'?c:'';email='';customerName='';quantity=1;
+    }
+    if(!email)email=findEmail();
+    if(!customerName)customerName=findName();
+    var phone=findPhone();
+    if(!productName){alert('Product name is required.');return Promise.reject('no_product_name');}
+    if(!amountCents||amountCents<100){alert('Amount must be at least $1.00');return Promise.reject('invalid_amount');}
+    if(!email){alert('Please enter your email address.');return Promise.reject('no_email');}
+    var successBase=window.location.href.split('?')[0];
+    var __pLoc=(document.documentElement.lang||navigator.language||'en');
+    return fetch(apiBase+'/api/landing-pages/public/'+slug+'/payment/checkout',{
+      method:'POST',headers:{'Content-Type':'application/json'},
+      body:JSON.stringify({email:email,name:customerName,phone:phone||'',amountCents:amountCents,productName:productName,productDescription:productDescription,quantity:quantity,locale:__pLoc,successUrl:successBase+'?payment=success&product='+encodeURIComponent(productName)+'&session_id={CHECKOUT_SESSION_ID}',cancelUrl:successBase+'?payment=cancelled'})
+    }).then(function(r){return r.json();}).then(function(d){
+      if(d.checkoutUrl){window.location.href=d.checkoutUrl;}
+      else{alert(d.error||'Failed to process payment');throw new Error(d.error);}
+    });
+  };
+  Object.defineProperty(window,'__processPayment',{value:__realProcessPayment,writable:false,configurable:false});
+  document.addEventListener('DOMContentLoaded',function(){
+    var urlParams=new URLSearchParams(window.location.search);
+    if(urlParams.get('payment')==='success'){
+      var sidP=urlParams.get('session_id');
+      if(sidP){try{fetch(apiBase+'/api/landing-pages/public/'+slug+'/checkout/confirm',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({sessionId:sidP})}).catch(function(){});}catch(e){}}
+      var pName=urlParams.get('product')||'your item';
+      var overlay=document.createElement('div');overlay.id='payment-success-overlay';
+      overlay.style.cssText='position:fixed;top:0;left:0;right:0;bottom:0;background:rgba(0,0,0,0.5);display:flex;align-items:center;justify-content:center;z-index:999999;font-family:system-ui,-apple-system,sans-serif;';
+      function esc(s){return String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
+      var subTxt=successSubtext||('Thank you for purchasing '+pName+'.');
+      overlay.innerHTML='<div style="background:white;border-radius:16px;padding:40px;max-width:420px;width:90%;text-align:center;box-shadow:0 20px 60px rgba(0,0,0,0.15);"><div style="width:64px;height:64px;border-radius:50%;background:#dcfce7;background:color-mix(in srgb,'+successBtnColor+' 12%,white);margin:0 auto 20px;display:flex;align-items:center;justify-content:center;"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="'+successBtnColor+'" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></div><h2 style="margin:0 0 12px;font-size:24px;font-weight:700;color:#111827;">Payment Successful!</h2><p style="margin:0 0 24px;color:#6b7280;font-size:16px;">'+esc(subTxt)+'</p><button id="lp-pay-success-btn" style="padding:12px 32px;font-size:16px;font-weight:600;background:'+successBtnColor+';color:white;border:none;border-radius:8px;cursor:pointer;">'+esc(successBtnLabel)+'</button></div>';
+      document.body.appendChild(overlay);
+      var pBtn=document.getElementById('lp-pay-success-btn');
+      if(pBtn){pBtn.addEventListener('click',function(){if(successRedirect){window.location.href=successRedirect;}else{overlay.remove();window.history.replaceState({},'',window.location.pathname);}});}
+    }
+  });
+})();
+</script>
+<script data-cart>
+(function(){
+  var slug='SLKtHnyv7';
+  var apiBase='https://my.chatbees.io';
+  var successSubtext='';var successBtnLabel='Continue';var successBtnColor='#16a34a';var successRedirect='';
+  function findCartEmail(){
+    var ids=['email','emailAddress','buyer-email','buyerEmail','user-email','userEmail','checkout-email','customer-email','contact-email'];
+    for(var i=0;i<ids.length;i++){var el=document.getElementById(ids[i]);if(el&&el.value&&el.value.includes('@'))return el.value.trim();}
+    var inputs=document.querySelectorAll('input[type="email"],input[name*="email"],input[placeholder*="email"],input[placeholder*="Email"]');
+    for(var j=0;j<inputs.length;j++){if(inputs[j].value&&inputs[j].value.includes('@'))return inputs[j].value.trim();}
+    return '';
+  }
+  function findCartName(){
+    var ids=['name','fullName','full-name','buyer-name','buyerName','customer-name','userName','user-name'];
+    for(var i=0;i<ids.length;i++){var el=document.getElementById(ids[i]);if(el&&el.value)return el.value.trim();}
+    var inputs=document.querySelectorAll('input[name*="name"]:not([name*="email"]):not([type="email"]),input[placeholder*="name"]:not([placeholder*="email"]):not([type="email"]),input[placeholder*="Name"]:not([type="email"])');
+    for(var j=0;j<inputs.length;j++){if(inputs[j].value)return inputs[j].value.trim();}
+    return '';
+  }
+  function findCartPhone(){var ids=['phone','phoneNumber','phone-number','tel','telephone','mobile','mobileNumber','cell','contact-phone','buyer-phone'];for(var i=0;i<ids.length;i++){var el=document.getElementById(ids[i]);if(el&&el.value&&el.value.trim())return el.value.trim();}var inputs=document.querySelectorAll('input[type="tel"],input[name*="phone"],input[name*="tel"],input[name*="mobile"],input[placeholder*="phone"],input[placeholder*="Phone"]');for(var j=0;j<inputs.length;j++){if(inputs[j].value&&inputs[j].value.trim())return inputs[j].value.trim();}return '';}
+  var __realCart=function(arg){
+    var items, email='', customerName='', successUrl, cancelUrl, currency;
+    if(Array.isArray(arg)){items=arg;}
+    else if(arg&&typeof arg==='object'){
+      items=arg.items;email=arg.email||'';customerName=arg.name||arg.customerName||'';
+      successUrl=arg.successUrl;cancelUrl=arg.cancelUrl;currency=arg.currency;
+    }
+    if(!Array.isArray(items)||items.length===0){alert('No items in cart.');return Promise.reject('no_items');}
+    var cleanItems=[];var totalCents=0;
+    for(var i=0;i<items.length;i++){
+      var it=items[i];if(!it||typeof it!=='object'){alert('Invalid item at position '+i);return Promise.reject('bad_item');}
+      var nm=typeof it.name==='string'?it.name.trim():'';
+      if(!nm){alert('Item '+(i+1)+' is missing a name.');return Promise.reject('no_name');}
+      var amt=typeof it.amountCents==='number'?it.amountCents:(typeof it.amount==='number'?Math.round(it.amount*100):NaN);
+      if(!isFinite(amt)||amt<1){alert('Item "'+nm+'" needs a valid amount in cents.');return Promise.reject('bad_amount');}
+      var qty=(typeof it.quantity==='number'&&it.quantity>0)?Math.floor(it.quantity):1;
+      cleanItems.push({name:nm,description:it.description||'',amountCents:amt,quantity:qty});
+      totalCents+=amt*qty;
+    }
+    if(totalCents<50){alert('Cart total must be at least $0.50');return Promise.reject('total_too_low');}
+    if(!email)email=findCartEmail();
+    if(!customerName)customerName=findCartName();
+    var cartPhone=findCartPhone();
+    if(!email){var p=window.prompt('Enter your email for the receipt:','');if(p&&p.indexOf('@')>-1){email=p.trim();}else{alert('An email address is required to complete checkout.');return Promise.reject('no_email');}}
+    var successBase=window.location.href.split('?')[0];
+    var body={email:email,name:customerName,items:cleanItems,locale:(document.documentElement.lang||navigator.language||'en')};
+    if(currency)body.currency=currency;
+    if(cartPhone)body.phone=cartPhone;
+    body.successUrl=successUrl||(successBase+'?cart=success&email='+encodeURIComponent(email)+'&session_id={CHECKOUT_SESSION_ID}');
+    body.cancelUrl=cancelUrl||(successBase+'?cart=cancelled');
+    return fetch(apiBase+'/api/landing-pages/public/'+slug+'/cart/checkout',{
+      method:'POST',headers:{'Content-Type':'application/json'},
+      body:JSON.stringify(body)
+    }).then(function(r){return r.json();}).then(function(d){
+      if(d.checkoutUrl){window.location.href=d.checkoutUrl;}
+      else{alert(d.error||'Failed to process checkout');throw new Error(d.error);}
+    });
+  };
+  try{Object.defineProperty(window,'__processCart',{value:__realCart,writable:false,configurable:false});}catch(e){window.__processCart=__realCart;}
+  document.addEventListener('DOMContentLoaded',function(){
+    var urlParams=new URLSearchParams(window.location.search);
+    if(urlParams.get('cart')==='success'){
+      var sidC=urlParams.get('session_id');
+      if(sidC){try{fetch(apiBase+'/api/landing-pages/public/'+slug+'/checkout/confirm',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({sessionId:sidC})}).catch(function(){});}catch(e){}}
+      if(document.getElementById('payment-success-overlay')||document.getElementById('donation-success-overlay')||document.getElementById('cart-success-overlay'))return;
+      var overlay=document.createElement('div');overlay.id='cart-success-overlay';
+      overlay.style.cssText='position:fixed;top:0;left:0;right:0;bottom:0;background:rgba(0,0,0,0.5);display:flex;align-items:center;justify-content:center;z-index:999999;font-family:system-ui,-apple-system,sans-serif;';
+      function esc(s){return String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
+      var subTxt=successSubtext||'Thank you for your order.';
+      overlay.innerHTML='<div style="background:white;border-radius:16px;padding:40px;max-width:420px;width:90%;text-align:center;box-shadow:0 20px 60px rgba(0,0,0,0.15);"><div style="width:64px;height:64px;border-radius:50%;background:#dcfce7;background:color-mix(in srgb,'+successBtnColor+' 12%,white);margin:0 auto 20px;display:flex;align-items:center;justify-content:center;"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="'+successBtnColor+'" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></div><h2 style="margin:0 0 12px;font-size:24px;font-weight:700;color:#111827;">Order Confirmed!</h2><p style="margin:0 0 24px;color:#6b7280;font-size:16px;">'+esc(subTxt)+'</p><button id="lp-cart-success-btn" style="padding:12px 32px;font-size:16px;font-weight:600;background:'+successBtnColor+';color:white;border:none;border-radius:8px;cursor:pointer;">'+esc(successBtnLabel)+'</button></div>';
+      document.body.appendChild(overlay);
+      var cBtn=document.getElementById('lp-cart-success-btn');
+      if(cBtn){cBtn.addEventListener('click',function(){if(successRedirect){window.location.href=successRedirect;}else{overlay.remove();window.history.replaceState({},'',window.location.pathname);}});}
+    }
+  });
+})();
+</script>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body id="top">
+<header class="nav" id="nav">
+<div class="wrap">
+<a class="brand" href="../" aria-label="GinsengWorld home"><img data-i="gw-emblem" alt="GinsengWorld logo" width="46" height="42"><b>GINSENGWORLD</b></a>
+<nav class="links" id="links">
+<a href="../" data-zh="首頁" data-ms="Utama">Home</a>
+<a href="../story/" data-zh="品牌故事" data-ms="Kisah Kami">Our Story</a>
+<a href="../products/" data-zh="產品系列" data-ms="Produk">Products</a>
+<a href="../partner/" data-zh="合作夥伴" data-ms="Rakan Kongsi">Partner</a>
+<a href="../corporate/" data-zh="企業資訊" data-ms="Korporat">Corporate</a>
+<a href="../contact/" data-zh="聯絡我們" data-ms="Hubungi">Contact</a>
+</nav>
+<div class="lang" role="group" aria-label="Language"><button id="bEn" class="on">EN</button><button id="bZh">繁中</button><button id="bMs">BM</button></div>
+<a class="btn" href="../contact/" data-zh="立即查詢" data-ms="Pertanyaan">Enquire</a>
+<a class="mlog" href="https://member.gwb2u.com/" target="_blank" rel="noopener" data-zh="會員登入" data-ms="Log Masuk Ahli">Member Login</a>
+<button class="burger" id="burger" aria-label="Menu"><i></i><i></i><i></i></button>
+</div>
+</header>
+<main>
+<section class="ph" data-section="policies-hero">
+<span class="glow"></span>
+<img class="deco" data-i="ginseng" alt="">
+<div class="wrap">
+<span class="eyebrow" data-zh="企業資訊" data-ms="Korporat">Corporate</span>
+<h1 data-zh="政策與治理" data-ms="Dasar &amp;amp; Tadbir Urus">Policies &amp; Governance</h1>
+<p class="lead" data-zh="以下為各項政策全文。點選政策名稱，即可直接前往。" data-ms="Baca setiap dasar sepenuhnya di bawah. Pilih satu dasar untuk terus ke bahagian tersebut.">Read each policy in full below. Choose a policy to go straight to it.</p>
+</div>
+</section>
+<nav class="pbar" id="pbar" aria-label="Policies" data-section="jump-links">
+<div class="wrap">
+<a class="pl" href="#privacy" data-zh="隱私政策" data-ms="Dasar Privasi">Privacy Policy</a>
+<a class="pl" href="#returns" data-zh="產品退換政策" data-ms="Dasar Pemulangan &amp;amp; Penukaran Produk">Product Return &amp; Exchange Policy</a>
+<a class="pl" href="#anti-bribery" data-zh="反賄賂與反貪腐政策" data-ms="Dasar Anti-Rasuah &amp;amp; Korupsi">Anti-Bribery &amp; Corruption Policy</a>
+<a class="pl" href="#whistleblower" data-zh="舉報政策" data-ms="Dasar Pemberi Maklumat">Whistleblower Policy</a>
+</div>
+</nav>
+<div class="pols">
+<div class="wrap">
+<p class="enote" role="note" data-zh="以下政策以英文原文公布。" data-ms="Dasar-dasar berikut diterbitkan dalam bahasa Inggeris."></p>
+<section class="pol" id="privacy" data-section="privacy">
+<h2 data-zh="隱私政策" data-ms="Dasar Privasi">Privacy Policy</h2>
+<div class="doc" lang="en">
+<p class="dt">PRIVACY POLICY</p>
+<h3>PERSONAL DATA PROTECTION POLICY</h3>
+<p>Dragon Ginseng Enterprise Sdn. Bhd. &#160;is committed to the protection of your personal data. The Personal Data Protection Act, 2010&#160;("Act")&#160;regulates the processing of personal data in commercial transactions and the Act requires Dragon Ginseng Enterprise Sdn. Bhd. to inform and explain to you Dragon Ginseng Enterprise Sdn. Bhd. collects and process personal data provided by you to Dragon Ginseng Enterprise Sdn. Bhd. and/or the website operated by Dragon Ginseng Enterprise Sdn. Bhd. at&#160;<a href="https://www.gwb2u.com/" target="_blank" rel="noopener">https://www.gwb2u.com</a>&#160;("Website"). The terms "personal data", "processing" "commercial transactions" and "relevant person" used in this Personal Data Protection Policy&#160;("Policy")&#160;shall have the meaning prescribed in the Act. For the purposes of this Policy the expression &#8220;the Company&#8221; or "we" or "us" shall refer to Dragon Ginseng Enterprise Sdn. Bhd. , whilst, the expression "you" or "your" shall refer and include the customer, potential customer, vendor, supplier, tenant, potential tenant or service provider and/or relevant person seeking or requesting the products and/or services from the Company.</p>
+<h3>TYPES OF PERSONAL DATA AND SOURCES OF PERSONAL DATA</h3>
+<p>The personal data provided by you and/or obtained independently by us from other lawful sources (if any such as from public depositories, credit reporting agencies, public domain, your employer, former employer and other authorized third parties) in our forms, agreements, Website, and/or other similar documents or usage of closed-circuit television&#160;("CCTV")&#160;systems in the Company may include information concerning name, identity card number, passport number, address, phone numbers (such as handphone, house and office), gender, occupation, designation, email address, name of school, vehicle registration number, model of vehicle, type of vehicle, information in audio and/or video format (including voice, video recording, CCTV, security recording and images (including photographs)&#160;(collectively &#8220;Personal Data&#8221;).</p>
+<p>Your visit to the Website may be recorded for statistical analysis purposes on the number of visitors to the Website and general usage patterns. Some of this information will be gathered through the use of "cookies". A cookie is a small file which asks permission to be placed on your computer's hard disk. Once you agree, the file is added and the cookie helps analyse web traffic or lets you know when you visit a particular site. We only use this information for statistical analysis purposes and then the data is removed from the system. A cookie in no way gives us access to your computer or any information about you, other than the data you choose to share with us. You can choose to accept or decline cookies. Most web browsers automatically accept cookies, but you can usually modify your browser setting to decline cookies if you prefer. This may prevent you from taking full advantage of the Website.</p>
+<h3>PURPOSES OF COLLECTING PERSONAL DATA</h3>
+<p>We will process Personal Data in connection with any commercial transactions for any of the following purposes:</p>
+<ul><li>to assess and process your request for our products and/or services, facilitate commercial transactions with you including without limitation the preparation of any relevant agreements and for maintaining our own accounts and records for the Company&#8217;s operational, administration and development requirements;</li><li>to verify your identity, updating your records, processing of invoices, payments, receipts, collecting debts, performing customer support and services, provide other requested products and/or services in the ordinary course of our business;</li><li>your participation in any programs, campaigns, contests or promotions conducted by us or on our behalf;</li><li>to facilitate special requirements such as those relating to any disability or medical condition which may affect the chosen services;</li><li>to communicate with you, deliver Policies, services or facilities, respond to your enquiries and clarifications via SMS, phone call, email, fax, mail and/or any other appropriate communication channels;</li><li>to conduct research and internal marketing analysis;</li><li>providing you with information of marketing, sale or promotion of the Company&#8217;s products and/or services from the Company&#8217;s newsletters, periodicals, lucky draws, contests and/or surveys via SMS, phone call, email, fax, mail and/or any other appropriate communication channels unless you have otherwise notified us that you do not wish for us to process your Personal Data for such purpose at the address stated below in this Policy;</li><li>conduct appropriate checks for credit-worthiness in the ordinary course of our business;</li><li>public disclosure and use of your Personal Data, images, photographs, voice and video recording for publicity purposes without payment or compensation if you become a winner in a contest;</li><li>for crime detection and prevention, internal investigations, compliance, audit or security purposes;</li><li>to enforce contractual and legal rights and obligations; and</li><li>to meet legal and regulatory requirements.</li></ul>
+<p>You hereby confirm that the Personal Data given by you or obtained from you is sufficient, accurate, complete and not misleading and that such Personal Data is necessary for us to provide our products and/or services to you. If you choose not to provide such Personal Data or if such Personal Data is insufficient, inaccurate, incomplete and/or misleading, the Company may not be able to provide you with the products and/or services you require or the required level of service.</p>
+<h3>DISCLOSURE OF PERSONAL DATA (WITHIN AND/OR OUTSIDE MALAYSIA)</h3>
+<ul><li>In order to deliver the products and/or services you require; you hereby consent and authorize us to disclose your Personal Data to the following parties (within and/or outside Malaysia);</li><li>our parent company, subsidiaries, related and associated companies;</li><li>our employees, consultants, accountants, auditors, lawyers, advisors, agents, contractors, vendors, co-marketing partner, service providers, merchants, financial institutions or shopping mall tenants to provide customer support, products and/or services;</li><li>actual or proposed assignees or transferees or buyers of any rights/businesses/assets of the Company&#8217;s ;</li><li>service and product providers (including those who assist us in providing the Website) for the Company&#8217;s operational, administration and development requirements;</li><li>your immediate family members and/or emergency contact person as may be notified to the Company from time to time;</li><li>where required by law, legal processes, debt collection, queries from the relevant authorities and/or matters relating to the life and death, security or property of an individual or the security or property of a corporation;</li><li>the general public by publishing your Personal Data, images, photographs, voice and video recording for publicity purposes without payment or compensation if you become a winner in a contest.</li></ul>
+<h3>RIGHT TO ACCESS AND/OR CORRECT PERSONAL DATA</h3>
+<p>You have the right to:</p>
+<ul><li>check whether we hold your Personal Data and request access to the same:</li><li>correct any Personal Data that is inaccurate, incomplete and outdated;</li><li>withdraw in full or in part your consent subject to any contractual conditions and legal restrictions;</li><li>communicate to us your objection to the use of your Personal Data for marketing purposes.</li></ul>
+<p>If you would like to request for access to or correction of your Personal Data or limit the processing of your Personal Data, make any inquiries or complaints, you may contact:</p>
+<p>Marketing Communications Executive<br>Dragon Ginseng Enterprise Sdn. Bhd.<br>Tel: +603-3291 7777<br>Email: <a href="mailto:cs@gwb2u.com">cs@gwb2u.com</a></p>
+<p>You are to put your request in writing for security reasons and verification purposes. In accordance with the applicable law, the Company will charge prescribed processing fee for all Personal Data access request made by you as follows:</p>
+<ol class="num"><li><span class="n">1.</span> <div class="t">Data access request for your Personal Data with a copy RM 10</div></li><li><span class="n">2.</span> <div class="t">Data access request for your Personal Data without a copy RM 2</div></li><li><span class="n">3.</span> <div class="t">Data access request for your sensitive personal data with a copy RM 30</div></li><li><span class="n">4.</span> <div class="t">Data access request for your sensitive personal data without a copy RM 5</div></li></ol>
+<p>In the event we refuse to adhere to your request for access and/or correction to your Personal Data, we will inform you of our reason for the refusal.</p>
+<h3>CONSENT FROM RELEVANT PERSON</h3>
+<p>In the event you provide Personal Data of any relevant person (such as emergency contact person, parents if the customer is a minor, court appointed guardian, authorised representatives, contractors, lawyers, financiers), then this Policy shall apply to the relevant person.</p>
+<p>You warrant to the Company that you have the authority or have been authorized by the relevant person, to the provision of Personal Data of the relevant person to the Company for the purposes and disclosure as stated in this Policy and you undertake to extend a copy of this Policy to the relevant person. The provision of this Policy shall be deemed as Policy given to and consent obtained from the relevant person.</p>
+<h3>CHANGES TO PERSONAL DATA</h3>
+<p>We will ensure your Personal Data is accurate, complete and up-to-date therefore we request that if there are changes to your Personal Data you should notify us directly at contact details set out above.</p>
+<h3>MODIFICATION OF THE POLICY</h3>
+<p>We may review and update this Policy from time to time to reflect changes in the Act. The latest version of the Policy will be made available upon your request at the above address or available at www.gwb2u.com. By continuing receiving and obtaining products and/or services from the Company following the modifications or changes to this Policy shall signify your acceptance to such modifications or changes.</p>
+</div>
+<p class="btt"><a href="#top" data-zh="回到頂部" data-ms="Kembali ke atas">Back to top</a></p>
+</section>
+<section class="pol" id="returns" data-section="returns">
+<h2 data-zh="產品退換政策" data-ms="Dasar Pemulangan &amp;amp; Penukaran Produk">Product Return &amp; Exchange Policy</h2>
+<div class="doc cls" lang="en">
+<p class="dt">PRODUCT(S) RETURN AND EXCHANGE POLICY</p>
+<p class="cl"><span class="n">1.</span> <span class="t">Under the Company&#8217;s Return and Exchange Policy, the Company will accept Product(s) for return and exchange only if:</span></p>
+<ul><li>the Product(s) delivered is in defective condition; or</li><li>the Product(s) delivered is different from the order made by the Customer; or</li><li>the Product(s) has expired.</li></ul>
+<p class="cl"><span class="n">2.</span> <span class="t">Before any Product(s) is returned to the Company for return and exchange, a written consent from the Company must be obtained and upon verification by the Company, the Product(s) will be exchanged with another Product. A defective Product(s) will be exchanged with a Product(s) in good condition; an incorrect Product(s) will be exchanged with a correct Product; and an expired Product(s) will be exchanged with an unexpired Product.</span></p>
+<p class="cl"><span class="n">3.</span> <span class="t">Product(s) to be returned and exchanged should be:</span></p>
+<ul><li>unaltered;</li><li>in good and resaleable condition;</li><li>not consumed; and</li><li>in original packaging.</li></ul>
+<p>If these conditions are not fulfilled or the Product(s) appears in an unreasonable condition, the said Product(s) shall NOT be accepted for return and exchange.</p>
+<p class="cl"><span class="n">4.</span> <span class="t">Customer should not accept damaged package(s) from the delivery/courier service company. Customer shall request the package(s) to be returned and report the damage to the Company immediately. Please include the order number and package number, if applicable, so the shipment may be replaced. Should any damage be discovered afterwards or should the shipment arrive in the absence of the consignee, notify the Company within forty-eight (48) hours of receipt of the package.</span></p>
+<p class="cl"><span class="n">5.</span> <span class="t">The Company will reasonably ensure that all packages are accurately weighed and contents are recorded before shipping. However, in the unlikely event a Product(s) is missing from a package, notify the Company within forty-eight (48) hours of such incident otherwise it will be assumed that the complete order was delivered.</span></p>
+<p class="cl"><span class="n">6.</span> <span class="t">A defective Product(s) or incorrect Product(s) or Product(s) that has expired are to be returned within seven (7) days from the receipt of the Product(s). The return of the Product(s) shall be accompanied with the following documentation:</span></p>
+<ul><li>Completed Product(s) Return Form;</li><li>Copy of Order Form (if any);</li><li>Relevant Invoice;</li><li>Consignment or Delivery Order; and</li><li>Airways Bill or courier slip</li></ul>
+<p class="cl"><span class="n">7.</span> <span class="t">The Customer shall NOT&#160;be entitled for a return and exchange under the following circumstances:</span></p>
+<ul><li>The Product(s) returned was found to be not defective, not delivered differently from the order made by the Customer or not expired; and</li><li>Not returned in accordance and in conformity with this Return and Exchange Policy</li></ul>
+<p>In the above circumstances, the Company will send back the Product(s) received for return and exchange to Customer at the Customer&#8217;s cost.</p>
+<p class="cl"><span class="n">8.</span> <span class="t">For return and exchange carried out by the Customer through courier service, the following shall be complied:</span></p>
+<ul><li>All Product(s) will be inspected by the Company on return;</li><li>The Product(s) remains the responsibility of the Customer until it reaches the Company and therefore Customer has to ensure the items are packed properly and shall not be damaged during the transition; and</li><li>The Company is not responsible for any Product(s) that was returned by the Customer to the Company by mistake or any illegal item that is placed by the Customer in the return packaging. In the event if the Company finds any illegal item placed in the return packaging, appropriate legal action will be taken against the Customer.</li></ul>
+<p class="cl"><span class="n">9.</span> <span class="t">This Return and Exchange Policy does not apply to Product(s) that has been stated as non-exchangeable.</span></p>
+<p class="cl"><span class="n">10.</span> <span class="t">Cost incurred for the return and exchange of the Product(s) shall be borne by the customer.</span></p>
+<p class="cl"><span class="n">11.</span> <span class="t">The Company shall not bear any responsibility for Product(s) lost or damaged during the return and exchange transition.</span></p>
+<p class="cl"><span class="n">12.</span> <span class="t">All return and exchange of Product(s) shall be effected subject to the Company&#8217;s stocks availability.</span></p>
+<p class="cl"><span class="n">13.</span> <span class="t">The Company reserves the right to refuse any return and exchange requests.</span></p>
+<p class="cl"><span class="n">14.</span> <span class="t">If the Company decides to refuse any request for return and exchange, the Customer is required to pay the shipping and all return charges within fourteen (14) days upon notification, failing which it shall be deemed that the Customer is no longer interested in the Product(s) and the Company reserves the right to dispose or deal with in any manner the Company deems fit, without any liability and/or further reference to the Customer.</span></p>
+<p class="fn">Please take note that the Company reserves the right to amend, change and edit the terms herein. All amendments and changes will be posted on the Website and shall be effective immediately.</p>
+</div>
+<p class="btt"><a href="#top" data-zh="回到頂部" data-ms="Kembali ke atas">Back to top</a></p>
+</section>
+<section class="pol" id="anti-bribery" data-section="anti-bribery">
+<h2 data-zh="反賄賂與反貪腐政策" data-ms="Dasar Anti-Rasuah &amp;amp; Korupsi">Anti-Bribery &amp; Corruption Policy</h2>
+<div class="doc" lang="en">
+<h3>INTRODUCTION</h3>
+<p>The Anti-Bribery and Corruption Policy (&#8220;Policy&#8221;) of GinsengWorld Biotech Berhad (&#8220;GBB&#8221; or &#8220;Company&#8221;) and its subsidiaries (&#8220;Group&#8221;) is drafted in accordance to subsection (5) of Section 17A under the Malaysian Anti-Corruption Commission Act 2009 and the Malaysian Anti-Corruption Commission (Amendment) Act 2018, and the Anti-Bribery and Corruption Policy based on the Guidelines on Adequate Procedures issued by the National Centre For Governance, Integrity and Anti-Corruption (GIACC).</p>
+<p>The Company is committed in ensuring that the Group meets its legal obligations and prevents, detects, minimises and eliminates all form of corrupt practices. The Policy encompasses an ethical framework that serves as a guide to the actions and behaviour of all Directors, employees of the Group and business associates which include but are not limited to current or prospective customers, joint venture or business partners, contractors, vendors, suppliers, distributors, outsourcing providers, consultants, agents, investors, advisers, associates, representatives or any other business partners (&#8220;Business Associates&#8221;) in the ordinary course of its business activities. It is reflective of the ever increasing need for effective corporate governance compliance measures in the conduct of the Group&#8217;s businesses. The Policy focuses on discipline, good conduct, professionalism, loyalty and integrity, and cohesiveness, which are seen to be critical success indicators of the Group. The Group will take reasonable and appropriate measures to ensure that its businesses do not participate in corrupt activities for its advantage or benefit.</p>
+<p>This Policy is supplemental to and shall be read together with the Company&#8217;s internal policies and procedures and Whistleblowing Policy.</p>
+<h3>OBJECTIVE OF THE POLICY</h3>
+<p>This Policy serves to ensure all Directors, employees of the Group and Business Associates are guided on standards of behaviour to be in compliance with all applicable laws, rules and regulations in discharging their duties. The Policy is non-exhaustive and is subject to review to further include additional obligations that the Directors, employees of the Group and Business Associates are expected to adhere to in the performance of their duties.</p>
+<h3>SCOPE</h3>
+<p>Applicable to all Directors (Executive and Non-Executive) of the Group, employees (including full-time, probationary, contract and temporary staff) of the Group and Business Associates. Each employee of the Group has a duty to read and understand the Policy. Violation of any of the Policy&#8217;s provisions may result in disciplinary action, including termination of employment.</p>
+<h3>DEFINITION OF BRIBERY, CORRUPTION AND GRATIFICATION</h3>
+<h4>Bribery</h4>
+<p>For the purpose of this Policy, bribery includes, but is not limited to, the promising or granting or the requesting or receiving of benefits in money or money&#8217;s worth to a person with the aim of influencing that person in order to obtain business or reward improperly or to gain any improper commercial, contractual, regulatory or personal advantage. It is the offer, promise, giving, soliciting, demanding or acceptance of an advantage as an inducement for an action which is illegal, unethical or a breach of trust. The most obvious form of inducement is the giving / offer of money, gifts, loans, fees, rewards, goods or an advantage, but it can include the promise of favours in the future.</p>
+<h4>Corruption</h4>
+<p>Corruption is the abuse of entrusted power for personal gain. Conflict of interest may arise in situations where personal interest either interfere, has the potential to interference, or is perceived to interfere with:</p>
+<ol class="num"><li><span class="n">1.</span> <div class="t">objectivity in performing professional obligations and duties.</div></li><li><span class="n">2.</span> <div class="t">exercising of judgement in the discharge of duties and responsibilities as well as in decision making.</div></li></ol>
+<p>The individual&#8217;s official position, company&#8217;s working hours, resources and assets or information</p>
+<p class="cont">accessible to him or her may be misused for personal interest or to the company&#8217;s disadvantage.</p>
+<h4>Gratification</h4>
+<p>Definition under Section 3 of Malaysian Anti-Corruption Commission Act 2009</p>
+<ol class="num"><li><span class="n">1.</span> <div class="t">money, donation, gift, loan, fee, reward, valuable security, property or interest in property being property of any description whether movable or immovable, financial benefit, or any other similar advantage;</div></li><li><span class="n">2.</span> <div class="t">any office, dignity, employment, contract of employment or services, and agreement to give employment or render services in any capacity;</div></li><li><span class="n">3.</span> <div class="t">any payment, release, discharge or liquidation of any loan, obligation or other liability, whether in whole or in part;</div></li><li><span class="n">4.</span> <div class="t">any valuable consideration of any kind, any discount, commission, rebate, bonus, deduction or percentage;</div></li><li><span class="n">5.</span> <div class="t">any forbearance to demand any money or money&#8217;s worth or valuable thing;</div></li><li><span class="n">6.</span> <div class="t">any other service or favour of any description, including protection from any penalty or disability incurred or apprehended or from any action or proceedings of a disciplinary, civil or criminal nature, whether or not already instituted, and including the exercise or the forbearance from the exercise of any right or any official power or duty; and</div></li><li><span class="n">7.</span> <div class="t">any offer, undertaking or promise, whether conditional or unconditional, of any gratification within the meaning of any of the preceding paragraphs (a) to (f).</div></li></ol>
+<h4>Application</h4>
+<p>This Policy is not set out to prohibit common practices which are proportionate, properly recorded, and lawful in the jurisdiction they are carried out. Practices that are aimed at establishing/strengthening relationships with suppliers and customers while promoting the Group&#8217;s products and/or services, must be carried out in moderation, be transparent without expecting the recipient to reciprocate either by performing, or failing to perform, any other task in return.</p>
+<h3>COMMON FORMS OF BRIBERY &amp; CORRUPTION</h3>
+<h4>Gifts</h4>
+<h5>Policy on Accepting Gifts by Third Parties or Giving Gifts to Third Parties</h5>
+<p>The Group&#8217;s policy on accepting gifts by third parties or giving gifts to third parties does not prohibit normal and transparent gifts that are deemed appropriate in nature, moderate in value, occasional and bona fide corporate hospitality, in the course of ordinary business, unless:</p>
+<ul><li>The exchange was made with the intention of receiving or performing personal favours or benefits;</li><li>Has the propensity to inappropriately influences business decision made by the recipient;</li><li>Portrays or has the potential to create the appearance of impropriety; and</li><li>Places the Group&#8217;s Business Associates or regulatory body in an obligatory position whether present or future.</li></ul>
+<p>Acceptance or giving of the following are strictly and expressly prohibited by the Group:</p>
+<ul><li>Gifts of gratuities or other items requested by staff members or any third parties that would benefit them personally, regardless of its value;</li><li>Gifts received or given during a tender process involving the giver or recipient;</li><li>Gifts of cash or cash equivalent (such as gift cards or certificates, lavish or unreasonable gifts, hospitality loans, fees, rewards, commissions, coupons, discounts or any other related forms);</li><li>Gifts prohibited by local law;</li><li>Gifts that the recipient knows the giver is not permitted to give; and</li><li>Gifts otherwise denied or previously denied by the Company.</li></ul>
+<p>The Group recommends that both, gifts received or presented used to benefit all employees ought to be recorded and be acknowledged by the giver in writing while setting out how that gift was distributed or utilised.</p>
+<p>Employees of the Group are expected to exercise sound judgement when accepting gifts and are required to obtain advice from their immediate superior, head of department if they are in any doubt.</p>
+<h4>Entertainment</h4>
+<h5>Policy on Invitation to Entertainment</h5>
+<p>The Group is committed to undertake and perform business with integrity and transparency but also appreciates the occasional offer of gifts and/invitations for meals or social events while preventing suspicion of corruption or misuse of Group&#8217;s assets.</p>
+<p>To ensure that gifts/invitations are only accepted appropriately, the following guidances are always to be adhered to by the employees of the Group:</p>
+<p>Invitations to Lunch, Dinner and/or Social Events offered by Third Parties:</p>
+<ul><li>Must be reasonable, proportionate, and made in good faith to improve the image of a commercial organisation or establish cordial relations;</li><li>The recipient should never create the appearance of receiving a bribe, a payoff, obtaining and retaining business, or securing a biased and unfair advantage;</li><li>The giver should not be seen to be entitled to receive preferential treatment, obtain an improper or unfair advantage through the invitation; and</li><li>Is reasonable and appropriate in the context of the business occasion.</li></ul>
+<p>Acceptance or giving of the following is strictly and expressly prohibited by the Group:</p>
+<ul><li>Any events that would undermine or damage the reputation of the Group, e.g. adult entertainment, gambling, lewd behaviour;</li><li>Invitations that the recipient knows he or she is unable to accept;</li><li>Invitations otherwise denied or previously denied by the management of the Group; and</li><li>Invitations made amidst a tender process involving the giver or recipient.</li></ul>
+<p>Employees of the Group are expected to exercise sound judgement when accepting any offers to invitation and are required to obtain advice from their immediate superior or head of department if they are in any doubt.</p>
+<h4>Travel</h4>
+<h5>Policy on Accepting Travel Offers by Third Parties</h5>
+<p>Occasionally, the Group deems it appropriate for third parties to pay for travel-related expenses for its employees. However, the said offer of travel must be approved by the employee&#8217;s head of department, who should take into serious consideration the following:</p>
+<ul><li>The primary purpose of the travel must be business related</li><li>Itinerary minimises side trips and avoids tourist destinations</li><li>Travel offered for family members is not allowed</li></ul>
+<p>Employees of the Group are expected to exercise sound judgement when accepting travel offers and</p>
+<p class="cont">are required to obtain advice from their head of department or a member of the legal team if they are in any doubt.</p>
+<h4>Facilitation Payments</h4>
+<p>Facilitation payments refer to unofficial payments or other advantages made to secure or expedite performance of a routine action by an officer of a public body. Directors or employees shall not promise or offer facilitation payments to an officer of any public body. However, there could be circumstances arise in which the Directors or employees have no alternative but to make a facilitation payment in order to protect themselves from injury, loss of life or liberty where their security is at stake. Any request for facilitation payment must be reported immediately to the superior or Head of Division or management for further advice.</p>
+<h4>Donations &amp; Sponsorships</h4>
+<p>Donations and sponsorships may be given for legitimate or valid causes to support local community or welfare development and reciprocal business arrangements. However, it must be ensured that donations and sponsorships are not used as a scheme to conceal bribery or corruption practices or to influence business decisions.</p>
+<p>The Directors must ensure the following:</p>
+<ul><li>Request for donation and sponsorship is to be supported by an official request in writing by the intended recipient;</li><li>Background and reputation of the intended recipient is to be reviewed in writing before approval by immediate superior or head of department; and</li><li>Upon receipt of donation / sponsorship by the recipient, receipt of acknowledgement is to be obtained from the recipient.</li></ul>
+<h3>BUSINESS ASSOCIATES</h3>
+<ol class="num"><li><span class="n">1.</span> <div class="t">As part of the Group&#8217;s commitment to combat bribery, the Group expects all Business Associates to refrain from bribery.</div></li><li><span class="n">2.</span> <div class="t">If suspicion of bribery and corruption arises in the dealings with any Business Associate, the Group shall seek an alternative provider of the services / goods.</div></li><li><span class="n">3.</span> <div class="t">The Group expects all Business Associates acting on behalf of the Group to contractually agree to refrain from bribery and corruption, and to adhere to this Policy.</div></li><li><span class="n">4.</span> <div class="t">If the Group is not satisfied that bribery and corruption prevention has been upheld, due diligence shall be undertaken with regard to any Business Associate intending to act on the Group&#8217;s behalf.</div></li><li><span class="n">5.</span> <div class="t">The extent of the due diligence should be risk-based and shall include a bribery risk assessment. Due diligence may include a search through relevant databases, checking for relationships with public officials, and documenting the reasons for choosing one particular Business Associate over another.</div></li><li><span class="n">6.</span> <div class="t">The Group shall endeavour to include clauses in all contracts enabling the Group to terminate any contract in which bribery or corruption has been observed.</div></li><li><span class="n">7.</span> <div class="t">The Group strives to build and strengthen its relationships with Business Associates. In ensuring that Business Associates adhere to industry best practice and accepted standards of behaviour, Business Associates may be required to complete the Business Partner Compliance Verification form, where deemed necessary based on circumstantial requirements.</div></li><li><span class="n">8.</span> <div class="t">Guidance and standards for appropriate practices and behaviours are expected to also be regulated to prevent corrupt practices.</div></li></ol>
+<h3>RESPONSIBILITIES OF EMPLOYEES</h3>
+<p>Employees are responsible for understanding and complying with this Policy. In particular, the role of all employees includes the following:</p>
+<ol class="num"><li><span class="n">1.</span> <div class="t">Be familiar with applicable requirements and directives of this Policy and communicate them to subordinates;</div></li><li><span class="n">2.</span> <div class="t">Promptly record all transactions and payments accurately and in reasonable detail;</div></li><li><span class="n">3.</span> <div class="t">Always raise suspicious transactions to immediate superiors for guidance on next course of action; and</div></li><li><span class="n">4.</span> <div class="t">Promptly report violations or suspected violations through appropriate channels.</div></li></ol>
+<h3>RECORD MANAGEMENT &amp; CONTROL</h3>
+<p>Accurate and complete invoices, documents, and records of all the Group&#8217;s transactions with third parties including customers, suppliers, and business contacts are to be maintained to ensure they are bona fide and conform to generally accepted and applicable laws and regulations.</p>
+<h3>TRAINING AND COMMUNICATION</h3>
+<p>This Policy is a public document which is published on our website and shall be communicated to all our employees and Business Associates. Our employees and Business Associates are required to understand the Company&#8217;s position on anti-bribery and anti-corruption. Adequate training on this Policy shall be provided to our employees, especially to new recruits. This Policy must be communicated to all new Business Associates at the outset of our business relationship with them and as appropriate thereafter. Wherever possible, all the Business Associates should be sent a copy of this Policy at the outset of the business relationship or shall always refer to this Policy published on our Company&#8217;s website.</p>
+<h3>AWARENESS &amp; COMPLIANCE WITH LAWS &amp; REGULATIONS</h3>
+<p>The Group is committed to always comply with applicable laws, rules, and regulations of all relevant authorities in jurisdictions where it operates. Appropriate and reasonable measures shall be taken to ensure the Group complies with the Policy (including any amendment thereof).</p>
+<h3>ADMINISTRATION</h3>
+<h4>Reporting of Violation of Policy</h4>
+<p>An employee of the Group who encounters actual or suspected violation of the Policy is encouraged to:</p>
+<ul><li>obtain independent advice, if he or she is not certain of an appropriate legal or ethical course of action; and</li><li>whistle blow or report any concerns through appropriate channels under the Group&#8217;s</li></ul>
+<p class="cont in">Whistleblower Policy.</p>
+<p>No individual shall be discriminated against or subject to any form of reprisal for:</p>
+<ul><li>refusing to pay or receive bribes or participate in any form of unethical activities; and</li><li>raising or reporting genuine suspicions, concerns or queries in good faith on actual or suspected violation of the Policy.</li></ul>
+<p>Should an investigation conclude that an improper conduct had been committed, the matter shall be handled in accordance with the Group&#8217;s disciplinary procedures and applicable laws and regulations of the jurisdiction in which the Group is situated in. Improper conduct includes but limited to illegal act, malpractice, unethical conduct, and other forms of wrongful conduct, which if proven, constitutes a disciplinary or criminal offence.</p>
+<h4>Declarations</h4>
+<p>All employees are required to sign a Staff Declaration Form on the Policy that they have read, understood and will abide by the Policy before returning the Form to the Human Resources Department for safekeeping.</p>
+<h3>MONITORING &amp; REVIEW OF POLICY</h3>
+<p>The Group is aware that managing a framework that spells out its internal policy on anti-bribery and corruption is a continuous process that requires systematic reviews and monitoring to ensure its objectives are met. The Corporate Governance Committee shall review and monitor compliance of the Policy regularly or when there are changes or amendments in the relevant legislation or business environment which may impact the Group&#8217;s businesses locally or overseas.</p>
+<p>Date Issued&#160;&#160; : 19 March 2026</p>
+<p class="fn">Please take note that the Company reserves the right to amend, change and edit the terms herein. All amendments and changes will be posted on the Website and shall be effective immediately.</p>
+</div>
+<p class="btt"><a href="#top" data-zh="回到頂部" data-ms="Kembali ke atas">Back to top</a></p>
+</section>
+<section class="pol" id="whistleblower" data-section="whistleblower">
+<h2 data-zh="舉報政策" data-ms="Dasar Pemberi Maklumat">Whistleblower Policy</h2>
+<div class="doc" lang="en">
+<p class="dt">WHISTLEBLOWER POLICY</p>
+<h3>POLICY STATEMENT</h3>
+<p>The Whistleblower Policy of GinsengWorld Biotech Berhad (&#8220;GBB&#8221; or &#8220;Company&#8221;) and its subsidiaries (&#8220;Group&#8221;) provides avenue for all employees, business partners and other stakeholders to disclose any improper conduct or incident in relation to the Group, i.e. questionable accounting, internal accounting controls or auditing matters or potential violations of the law within the Group. The Group aspires to conduct its business in the highest standards of ethical, responsible and transparent manner as well as good Corporate Governance practices in the workplace.</p>
+<p>The Chairman of the Audit Committee shall be responsible for the effective implementation of the policy supported by the Management.</p>
+<h3>OBJECTIVE OF THE POLICY</h3>
+<p>This policy is to provide an avenue for all employees, business partners and other stakeholders to disclose any improper conduct or incident in relation to the Group in accordance with the procedures to provide protection for employees and members of the public who report such allegations. The following are the purposes of this policy:</p>
+<ul><li>To provide a possibility for employees, business partners and other stakeholders to raise serious and sensitive concerns;</li><li>To provide proper internal reporting channel to make a disclosure to disclose any improper or unlawful conduct in accordance with the procedures under this policy;</li><li>To ensure that such concerns are treated seriously and appropriately;</li><li>To re-assure that any person raising a serious concern will be protected from detrimental action or unfair treatment for disclosing concerns in good faith;</li><li>To help develop a culture of accountability and integrity within the Group; and</li><li>To deter misconduct and promote standards of good corporate practices.</li></ul>
+<p>This Policy governs the disclosures, reporting and investigation of misconduct within the Group as well as the protection offered to the persons making those disclosures from detrimental action in accordance to Whistleblower Protection Act 2010. Such misconduct or criminal offences include the following:</p>
+<ul><li>Fraud, corruption, theft and misuse of the Company&#180;s properties/resources;</li><li>Bribery, blackmail and miscarriage of justice;</li><li>Abuse of power;</li><li>Conflict of interest without disclosure;</li><li>Sexual harassment;</li><li>Inappropriate business practice; and</li><li>Non Compliance with requirements and standards of a regulatory body.</li></ul>
+<h3>CONFIDENTIALITY</h3>
+<p>It is the Group&#180;s policy to treat all concerns and issues raised under this policy in a confidential manner. The identity of the complainant shall be kept confidential from any act of interference that may be detrimental to the whistleblower. The Group assures that all reports will be treated with strict confidentiality, and upon verification of genuine cases, prompt investigation will be carried out. Such protection is accorded even if the investigation later reveals that the whistleblower is mistaken as to the facts and the rules and procedures involved.</p>
+<p>Upon the completion of the whistleblowing process and procedures, the whistleblower will be accorded the privilege to be notified on the outcome of the disclosure.</p>
+<p>The Group reserves the right not to inform the whistleblower of the precise action plan and/or the outcome of the investigation as this may infringe a duty of confidentiality owned to someone else. The Group also reserves the right to amend this policy from time to time.</p>
+<h3>NO DISCRIMINATION OR RETALIATION</h3>
+<p>GBB will ensure that there will be no discriminatory or retaliatory action against any employee or third party who reports a concern to the Group in good faith based on his/her personal knowledge. If a person believes that he or she has been retaliated against for reporting or participating in an investigation, he/she should immediately report such perceived retaliation to the Chairman of Audit Committee, a senior independent Non-Executive Director.</p>
+<p>All such reports will also be investigated confidentially. Hence, the Group will not carry out or, to the fullest extent reasonably within its power, permit any retribution or retaliation of any kind against any individual for submitting any report in good faith.</p>
+<h3>PROCEDURES</h3>
+<ol class="num"><li><span class="n">1.</span> <div class="t">Each complaint or concern will be received by the Chairman of Audit Committee, a senior independent Non-Executive Director.</div></li><li><span class="n">2.</span> <div class="t">The Chairman of Audit Committee shall:<ol class="num"><li><span class="n">I.</span> <div class="t">record all reported complaints or concerns;</div></li><li><span class="n">II.</span> <div class="t">consider the seriousness and credibility of the complaint or concern raised ; and</div></li><li><span class="n">III.</span> <div class="t">proceed accordingly in determining the appropriate action. Some complaints or concerns may be resolved without requiring investigation.</div></li></ol>
+</div></li><li><span class="n">3.</span> <div class="t">The Chairman of Audit Committee may, in his/her sole discretion, consult with the Audit Committee (or a body appointed by the Audit Committee) and any senior members of the management. He or she may also engage external auditors, investigators and/or legal counsel to assist in the investigation and analysis of the results thereof.</div></li><li><span class="n">4.</span> <div class="t">The conclusions of the investigation shall be submitted to the Audit Committee. The Audit Committee may decide on placing any investigation report before the Board of Directors depending on the gravity and magnitude of the violation.</div></li></ol>
+<h3>REMEDIAL ACTION</h3>
+<p>In case an investigation shows any violation of this policy, appropriate remedial action will be taken.</p>
+<h3>RETENTION OF THE RECORDS</h3>
+<p>The Group shall retain a copy of all complaints or concerns, investigation reports and all relevant documentation thereof. The Audit Committee shall decide the period of retention of all these records, subject to limitations in applicable legislation.</p>
+<p><strong>Notes:</strong> Disclosure can be submitted to <a href="mailto:whistleblowing@gwb2u.com">whistleblowing@gwb2u.com</a></p>
+</div>
+<p class="btt"><a href="#top" data-zh="回到頂部" data-ms="Kembali ke atas">Back to top</a></p>
+</section>
+</div>
+</div>
+</main>
+<footer data-section="footer">
+<div class="wrap">
+<div class="fg">
+<div><img loading="lazy" data-i="gw-logo-full" alt="GinsengWorld"><p data-zh="健康活力，關懷生命。" data-ms="Kesihatan dan kecergasan, menghargai kehidupan.">Health and vitality, caring for life.</p><p class="soc"><a href="https://www.facebook.com/profile.php?id=61577509244845" target="_blank" rel="noopener">Facebook · GinsengWorld</a><a href="https://www.facebook.com/DragonGinsengMY/" target="_blank" rel="noopener">Facebook · Dragon Ginseng</a><a href="https://www.instagram.com/ginsengworld2u" target="_blank" rel="noopener">Instagram</a><a href="https://www.tiktok.com/@ginseng.world" target="_blank" rel="noopener">TikTok</a><a href="https://www.xiaohongshu.com/user/profile/693b914d0000000003011e1b" target="_blank" rel="noopener" data-zh="小紅書">Xiaohongshu</a></p></div>
+<div><h5 data-zh="網站導覽" data-ms="Terokai">Explore</h5><ul><li><a href="../" data-zh="首頁" data-ms="Utama">Home</a></li><li><a href="../story/" data-zh="品牌故事" data-ms="Kisah Kami">Our Story</a></li><li><a href="../products/" data-zh="產品系列" data-ms="Produk">Products</a></li><li><a href="../partner/" data-zh="合作夥伴" data-ms="Rakan Kongsi">Partner</a></li><li><a href="../corporate/" data-zh="企業資訊" data-ms="Korporat">Corporate</a></li><li><a href="../contact/" data-zh="聯絡我們" data-ms="Hubungi">Contact</a></li></ul></div>
+<div><h5 data-zh="聯絡" data-ms="Hubungi">Contact</h5><ul><li><a href="tel:+60332917777">+603-3291 7777</a></li><li><a href="mailto:info.gbb@gwb2u.com">info.gbb@gwb2u.com</a></li><li>Klang, Selangor, Malaysia</li><li><a href="https://member.gwb2u.com/" target="_blank" rel="noopener" data-zh="會員登入" data-ms="Log Masuk Ahli">Member login</a></li></ul></div>
+</div>
+<div class="fine"><span>© 2026 GinsengWorld Biotech Berhad 202401032229 (1570073-X). All rights reserved.</span><span>Website by Light Wave Creators</span></div>
+</div>
+</footer>
+<a class="ftop" id="ftop" href="#top" data-zh="回到頂部" data-ms="Kembali ke atas">Back to top</a>
+<script>
+(function(){
+var d=document,$=function(s){return d.querySelector(s)},$$=function(s){return [].slice.call(d.querySelectorAll(s))};
+var G={"gw-logo-full":"1Tu7PsEmOFpaD3ixoLY-nX7b_y9aeexxX","gw-emblem":"1NDZQP1FV61BM-hTndM1061dGkCtNL_86","ginseng":"1_wpagFQTe46xqy1yyzoMxBo6xfQdqklJ"};
+var U='https://lh3.googleusercontent.com/d/';
+$$('img[data-i]').forEach(function(i){var id=G[i.getAttribute('data-i')],n=0,u=[U+id+'=w800-rw-lo',U+id+'=w1600',U+id+'=w800-rw-lo'];
+i.onerror=function(){n++;if(n>=u.length){i.onerror=null;return}setTimeout(function(){i.src=u[n]},800*n)};i.src=u[0]});
+var nav=$('#nav'),bar=$('#pbar'),ftop=$('#ftop'),pls=$$('.pl'),secs=$$('.pol');
+function navH(){var r=d.documentElement.style;r.setProperty('--navh',nav.offsetHeight+'px');
+r.setProperty('--barh',(getComputedStyle(bar).position==='sticky'?bar.offsetHeight:0)+'px')}
+navH();window.addEventListener('resize',navH);window.addEventListener('load',navH);
+$('#burger').addEventListener('click',function(){d.body.classList.toggle('menu')});
+$$('#links a').forEach(function(a){a.addEventListener('click',function(){d.body.classList.remove('menu')})});
+var nodes=$$('[data-zh],[data-ms]');nodes.forEach(function(n){n.setAttribute('data-en',n.innerHTML)});
+var HL={en:'en',zh:'zh-Hant',ms:'ms'};
+var TT={en:'Policies & Governance | GinsengWorld',zh:'政策與治理｜世界人蔘 GinsengWorld',ms:'Dasar & Tadbir Urus | GinsengWorld'};
+var BT={en:'bEn',zh:'bZh',ms:'bMs'},cur='en';
+function setLang(l){if(!HL[l])l='en';cur=l;
+nodes.forEach(function(n){var v=n.getAttribute('data-'+l);if(v===null)v=n.getAttribute('data-en');n.innerHTML=v});
+d.documentElement.lang=HL[l];d.title=TT[l];
+for(var k in BT){var b=$('#'+BT[k]);b.classList.toggle('on',k===l);b.setAttribute('aria-pressed',k===l?'true':'false')}
+navH();spy();
+try{localStorage.setItem('gwLang',l)}catch(e){}}
+for(var k in BT){(function(k){$('#'+BT[k]).addEventListener('click',function(){setLang(k)})})(k)}
+function spy(){var off=nav.offsetHeight+(parseFloat(d.documentElement.style.getPropertyValue('--barh'))||0)+60,on=null;
+secs.forEach(function(s){if(s.getBoundingClientRect().top<=off)on=s.id});
+pls.forEach(function(a){var is=a.getAttribute('href')==='#'+on;a.classList.toggle('on',is);if(is)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current')});
+ftop.classList.toggle('on',bar.getBoundingClientRect().bottom<0)}
+var tk=false;window.addEventListener('scroll',function(){if(tk)return;tk=true;requestAnimationFrame(function(){tk=false;spy()})},{passive:true});
+var want='en';try{want=localStorage.getItem('gwLang')||'en'}catch(e){}
+var m=/[?&]lang=(en|zh|ms)(?:&|#|$)/.exec(location.search);if(m)want=m[1];
+setLang(want);
+function toHash(){var h=location.hash.slice(1);if(!/^[a-z-]+$/.test(h))return;var t=d.getElementById(h);
+if(t&&t.classList.contains('pol')){var r=d.documentElement,o=r.style.scrollBehavior;r.style.scrollBehavior='auto';t.scrollIntoView();r.style.scrollBehavior=o;spy()}}
+toHash();window.addEventListener('load',toHash);
+})();
+</script>
+<script>
+/* gw voice: the chat opens through our own helper page, so the greeting plays at once on any domain */
+(function(){
+var K='https://my.chatbees.io/p/ByrfxPuvn',d=document,D=Object.getOwnPropertyDescriptor(HTMLIFrameElement.prototype,'src');
+function lang(){var l=d.documentElement.lang||'en';return /^zh/.test(l)?'zh':/^ms/.test(l)?'ms':'en'}
+function tell(f){f.contentWindow&&f.contentWindow.postMessage({gwLang:lang()},'https://my.chatbees.io')}
+Object.defineProperty(HTMLIFrameElement.prototype,'src',{configurable:true,enumerable:true,get:D.get,set:function(v){v=String(v);if(v.indexOf('https://my.chatbees.io/widgets/46897309?')===0){v=K+v.slice(v.indexOf('?'))+'&gwl='+lang();this.addEventListener('load',function(){tell(this)})}D.set.call(this,v)}});
+new MutationObserver(function(){[].forEach.call(d.querySelectorAll('iframe[src^="'+K+'"]'),tell)}).observe(d.documentElement,{attributes:true,attributeFilter:['lang']});
+})();
+</script>
+<script src="https://my.chatbees.io/widget.js" data-widget="46897309" async></script>
+</body>
+</html>
