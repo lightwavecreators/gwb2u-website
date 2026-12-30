@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://lightwavecreators.github.io/gwb2u-website/sitemap.xml
