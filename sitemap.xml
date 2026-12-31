@@ -1,38 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://www.gwb2u.com/contact/</loc>
-    <lastmod>2026-12-31T05:15:19.211Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://www.gwb2u.com/corporate/</loc>
-    <lastmod>2026-12-31T05:15:11.203Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://www.gwb2u.com/partner/</loc>
-    <lastmod>2026-12-31T05:15:01.976Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://www.gwb2u.com/story/</loc>
-    <lastmod>2026-12-31T05:14:54.273Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://www.gwb2u.com/products/</loc>
-    <lastmod>2026-12-31T05:14:46.478Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
     <loc>https://www.gwb2u.com/</loc>
-    <lastmod>2026-12-31T05:14:38.556Z</lastmod>
+    <lastmod>2026-12-31T10:42:26.245Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
     <loc>https://www.gwb2u.com/policies/</loc>
-    <lastmod>2026-12-30T23:36:38.633Z</lastmod>
+    <lastmod>2026-12-31T10:42:14.117Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://www.gwb2u.com/products/</loc>
+    <lastmod>2026-12-31T10:42:13.729Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://www.gwb2u.com/contact/</loc>
+    <lastmod>2026-12-31T10:42:13.369Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://www.gwb2u.com/corporate/</loc>
+    <lastmod>2026-12-31T10:42:12.748Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://www.gwb2u.com/partner/</loc>
+    <lastmod>2026-12-31T10:42:12.334Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://www.gwb2u.com/story/</loc>
+    <lastmod>2026-12-31T10:42:11.907Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
 </urlset>
