@@ -122,3 +122,11 @@ html{font-variant-numeric:lining-nums}.ti b,.card i{font-family:"Noto Serif TC",
 .tlend{padding:6px 0 0 40px;font-family:"Cormorant Garamond","Noto Serif TC",serif;font-size:36px;line-height:1.4;color:#8a6a12}
 html[lang^="zh"] .tlend{font-family:"Noto Serif TC",serif}
 @media(max-width:680px){.ti b{font-size:52px}.ti:before{top:17px}.ti h3{font-size:25px}.ti{padding-bottom:46px}.tlend{font-size:27px}}
+
+/* gw header and simplified */
+@media(max-width:1320px){.nav .links{position:fixed;top:0;left:0;right:0;height:100vh;height:100dvh;background:var(--navy);flex-direction:column;justify-content:center;align-items:center;gap:26px;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .4s,visibility .4s;z-index:-1}body.menu .nav .links{opacity:1;visibility:visible;pointer-events:auto}.nav .burger{display:block}.nav .wrap{gap:12px}.nav .mlog,.nav .wrap>.btn{display:none!important}.nav .links a.ml{display:inline-flex;border:1px solid var(--gold);color:var(--gold2);padding:12px 22px;margin-top:6px}.nav .links a.ml:after{display:none}}
+@media(min-width:1381px) and (max-width:1440px){.nav .wrap{gap:12px}.nav .links{gap:14px}.nav .wrap>.btn{padding-left:14px;padding-right:14px}}html[lang="ms"] .nav .wrap>.btn{display:none}
+.pc h3[data-sc]:after,.pc h4[data-sc]:after,#rName[data-sc]:after,.dm h2[data-sc]:after{content:attr(data-sc);display:block;margin-top:5px;font-family:"Noto Sans TC",sans-serif;font-size:.7em;font-weight:500;line-height:1.5;letter-spacing:.02em;opacity:.75}
+html[lang^="zh"] h1,html[lang^="zh"] h2{text-wrap:balance}
+.nav .lang{flex:0 0 auto}.nav .lang button{min-width:42px;text-align:center}
+@media(max-width:760px){.brand b{display:none}.nav .wrap{padding:0 16px;gap:10px}.nav .lang button{min-width:44px;height:44px;padding:0 4px;font-size:15px;letter-spacing:.02em;color:#fff}.nav .lang button.on{color:var(--navy)}.nav .burger{width:44px;height:44px;flex:0 0 auto}.nav .burger i{left:11px;right:11px}.nav .burger i:nth-child(1){top:15px}.nav .burger i:nth-child(2){top:21px}.nav .burger i:nth-child(3){top:27px}.nav .mlog{display:none}.nav .links a.ml{display:inline-flex}}
