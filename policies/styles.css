@@ -171,3 +171,10 @@ html[lang^="zh"] .ftop{font-size:17px}
 @media(max-width:1239px){.ftop.on{display:inline-flex}}
 @media(max-width:560px){.pols .wrap{padding:0}.pol{border-left:0;border-right:0;padding-left:22px;padding-right:22px}.pol:before{left:0;right:0}.enote{margin-left:14px;margin-right:14px}.pol .doc h4{font-size:19px}}
 @media print{.nav,.pbar,.ftop,footer,.btt{display:none}.ph{padding:20px 0;background:none;color:#000}.pol{border:0;break-inside:auto}}
+
+/* gw header and simplified */
+.nav .links a.ml{display:none;border:1px solid var(--gold);color:var(--gold2);padding:12px 22px;margin-top:6px}
+.pc h3[data-sc]:after,.pc h4[data-sc]:after,#rName[data-sc]:after,.dm h2[data-sc]:after{content:attr(data-sc);display:block;margin-top:5px;font-family:"Noto Sans TC",sans-serif;font-size:.7em;font-weight:500;line-height:1.5;letter-spacing:.02em;opacity:.75}
+html[lang^="zh"] h1,html[lang^="zh"] h2{text-wrap:balance}
+.nav .lang{flex:0 0 auto}.nav .lang button{min-width:42px;text-align:center}
+@media(max-width:760px){.brand b{display:none}.nav .wrap{padding:0 16px;gap:10px}.nav .lang button{min-width:44px;height:44px;padding:0 4px;font-size:15px;letter-spacing:.02em;color:#fff}.nav .lang button.on{color:var(--navy)}.nav .burger{width:44px;height:44px;flex:0 0 auto}.nav .burger i{left:11px;right:11px}.nav .burger i:nth-child(1){top:15px}.nav .burger i:nth-child(2){top:21px}.nav .burger i:nth-child(3){top:27px}.nav .mlog{display:none}.nav .links a.ml{display:inline-flex}}
