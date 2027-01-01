@@ -412,7 +412,7 @@
     <div class="head"><span class="eyebrow" data-zh="科研工藝">Science &amp; craft</span><h2 data-zh="一株人蔘的旅程">The journey of a single root</h2></div>
     <div class="ghost" id="ghost">01</div>
     <div class="halo" id="halo"></div>
-    <canvas class="gs" id="gs" width="432" height="768" role="img" aria-label="Dragon Ginseng Refined Ginseng Powder: the tin opens and fine ginseng powder rises as you scroll"></canvas>
+    <canvas class="gs" id="gs" width="864" height="1536" role="img" aria-label="Dragon Ginseng Refined Ginseng Powder: the tin opens and fine ginseng powder rises as you scroll"></canvas>
     <div class="chap l on"><small data-zh="01 · 產地">01 · Origin</small><h3 data-zh="長白山">Changbai Mountain</h3><p data-zh="得天獨厚的黑土與氣候，匯聚天地靈氣，成就享譽世界的人蔘核心產區。">Rich black soil and a climate made for ginseng have shaped one of the world's most renowned ginseng regions.</p></div>
     <div class="chap r"><small data-zh="02 · 時間">02 · Patience</small><h3 data-zh="土地裡的六年">Six years in the soil</h3><p data-zh="我們只採收足六年的人蔘，等待它完全成熟。">We harvest only six-year-old roots, when the plant has reached full maturity.</p></div>
     <div class="chap l"><small data-zh="03 · 精準">03 · Precision</small><h3 data-zh="低溫真空萃取">Low-temperature vacuum extraction</h3><p data-zh="以低溫真空萃取技術處理，保留人蔘的天然精華。">Low-temperature vacuum extraction, developed to preserve the natural character of the root.</p></div>
@@ -641,12 +641,15 @@ var story=$('.story'),gs=$('#gs'),halo=$('#halo'),ghost=$('#ghost'),chs=$$('.cha
 var xs=[15,-15,15,-15,15],rs=[-9,11,-7,9,-4];
 function lerp(a,b,t){return a+(b-a)*t}
 function ease(t){return t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2}
-var SH=['https://lh3.googleusercontent.com/d/1-9Y1Aqyg8IoNfI3j_9JfDU6xxyE5qWrO=s0','https://lh3.googleusercontent.com/d/1CdmJNVGfQp4EV6QllplhjqqLPCn6zEIT=s0','https://lh3.googleusercontent.com/d/1DBcnzU3x4-6ea7jgAj2wuw8r5PKKv-Pl=s0'],NF=60,PER=20,COLS=5,sheets=[],cx=gs.getContext('2d'),lastF=-1,hd=$('.stage .head'),KP=[[0,.11],[.16,.27],[.34,.45],[.6,.72],[.82,.88],[1,1]];
-SH.forEach(function(u,i){var im=new Image();im.onload=function(){sheets[i]=im;lastF=-1;onStory()};im.src=u});
+/* gw hd can: still can from the product photo + lid pieces + powder sheets; the mask keeps the label sharp behind the powder */
+var SH=['1He2hGEQbQUofTW_9-1DYK-1EXs0ePoBn','1u6vN82_g2GmY65VFb6Fg5n9egYr1gR3h','14mapwm1c7qNAZ3Oee4xqEWNAqJYlL2sH','1834XffUGxvu9wS0VDKOMKUGiU72SYga1','1QcUpZGc5FcPyH74zHXeze6F_DpaLHEQU'],NF=60,K0=26,sheets=[],cx=gs.getContext('2d'),lastF=-1,hd=$('.stage .head'),KP=[[0,.11],[.16,.27],[.34,.45],[.6,.72],[.82,.88],[1,1]];
+var LY=[639,639,639,632,621,593,571,545,523,496,468,440,413,389,366,336,319,303,289,277,266,256,248,241,236,229],oc=document.createElement('canvas'),ox=oc.getContext('2d');oc.width=360;oc.height=720;
+SH.forEach(function(u,i){var im=new Image();im.onload=function(){sheets[i]=im;lastF=-1;onStory()};im.src='https://lh3.googleusercontent.com/d/'+u+'=s0'});
 function canDraw(p){var u=1,j;for(j=1;j<KP.length;j++){if(p<=KP[j][0]){u=lerp(KP[j-1][1],KP[j][1],(p-KP[j-1][0])/(KP[j][0]-KP[j-1][0]));break}}
- var f=Math.round(u*(NF-1));if(f===lastF)return;var a=f,b=f,fr=0;
- function dr(n,al){var s=sheets[Math.floor(n/PER)];if(!s)return false;var q=n%PER,w=s.naturalWidth/COLS,hh=s.naturalHeight/4;cx.globalAlpha=al;cx.drawImage(s,(q%COLS)*w,Math.floor(q/COLS)*hh,w,hh,0,0,432,768);return true}
- if(dr(a,1)){if(fr>.02&&b!==a)dr(b,fr);lastF=f}cx.globalAlpha=1}
+ var f=Math.round(u*(NF-1)),b=sheets[0],l=sheets[1],n=f-K0,q=n%17,s=sheets[n<17?2:3],m=sheets[4];if(f===lastF)return;cx.imageSmoothingQuality='high';
+ if(f<K0){if(!b||!l)return;cx.drawImage(b,0,0);cx.drawImage(l,f%5*396,Math.floor(f/5)*300,396,300,f>6&&f<19?232:233,LY[f],396,300);lastF=f;return}
+ if(!s)return;cx.drawImage(s,q%5*576,Math.floor(q/5)*1024,576,1024,0,0,864,1536);
+ if(b&&m){ox.globalCompositeOperation='copy';ox.drawImage(m,n%9*150,Math.floor(n/9)*300,150,300,0,0,360,720);ox.globalCompositeOperation='source-in';ox.drawImage(b,252,708,360,720,0,0,360,720);cx.drawImage(oc,252,708)}lastF=f}
 var sp=null,sr=0;
 function onStory(){var r=story.getBoundingClientRect(),vh=window.innerHeight,tot=story.offsetHeight-vh,lead=vh*.3,q=Math.max(0,Math.min(1,(lead-r.top)/(tot+lead))),p=Math.max(0,Math.min(1,-r.top/tot));
  if(sp===null||Math.abs(q-sp)>.5||r.top>vh||r.bottom<0)sp=q;else sp+=(q-sp)*.22;if(Math.abs(q-sp)<.0015)sp=q;else if(!sr)sr=requestAnimationFrame(function(){sr=0;onStory()});
