@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://www.gwb2u.com/story/</loc>
+    <lastmod>2027-01-01T04:34:14.105Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
     <loc>https://www.gwb2u.com/contact/</loc>
     <lastmod>2027-01-01T04:22:37.472Z</lastmod>
     <changefreq>weekly</changefreq>
@@ -13,11 +18,6 @@
   <url>
     <loc>https://www.gwb2u.com/partner/</loc>
     <lastmod>2027-01-01T04:22:22.456Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://www.gwb2u.com/story/</loc>
-    <lastmod>2027-01-01T04:22:15.004Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
